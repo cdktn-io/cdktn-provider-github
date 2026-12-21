@@ -157,6 +157,7 @@ If you experience problems setting this value it might not be settable. Please t
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -169,6 +170,7 @@ If you experience problems setting this value it might not be settable. Please t
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -269,6 +271,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.addMoveTarget"></a>
 
@@ -416,6 +432,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.importFrom.parameter.provider"></a>
 
 - *Type:* io.cdktn.cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-github.enterpriseActionsWorkflowPermissions.EnterpriseActionsWorkflowPermissions.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
