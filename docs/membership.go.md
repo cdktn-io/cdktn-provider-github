@@ -4,7 +4,9 @@
 
 ### Membership <a name="Membership" id="@cdktn/provider-github.membership.Membership"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership github_membership}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership | github_membership}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.membership.Membership.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the Membership to import.
 
 The id of the existing Membership that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -874,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-github-go/github/v19/membership"
 | <code><a href="#@cdktn/provider-github.membership.MembershipConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.membership.MembershipConfig.property.username">Username</a></code> | <code>*string</code> | The user to add to the organization. |
 | <code><a href="#@cdktn/provider-github.membership.MembershipConfig.property.downgradeOnDestroy">DowngradeOnDestroy</a></code> | <code>interface{}</code> | Instead of removing the member from the org, you can choose to downgrade their membership to 'member' when this resource is destroyed. |
-| <code><a href="#@cdktn/provider-github.membership.MembershipConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#id Membership#id}. |
+| <code><a href="#@cdktn/provider-github.membership.MembershipConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#id \| Membership#id}. |
 | <code><a href="#@cdktn/provider-github.membership.MembershipConfig.property.role">Role</a></code> | <code>*string</code> | The role of the user within the organization. Must be one of 'member' or 'admin'. |
 
 ---
@@ -959,7 +961,7 @@ Username *string
 
 The user to add to the organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#username Membership#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#username | Membership#username}
 
 ---
 
@@ -975,7 +977,7 @@ Instead of removing the member from the org, you can choose to downgrade their m
 
 This is useful when wanting to downgrade admins while keeping them in the organization
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#downgrade_on_destroy Membership#downgrade_on_destroy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#downgrade_on_destroy | Membership#downgrade_on_destroy}
 
 ---
 
@@ -987,7 +989,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#id Membership#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#id | Membership#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1004,7 +1006,7 @@ Role *string
 
 The role of the user within the organization. Must be one of 'member' or 'admin'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#role Membership#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/membership#role | Membership#role}
 
 ---
 

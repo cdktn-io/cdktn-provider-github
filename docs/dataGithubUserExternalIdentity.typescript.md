@@ -4,7 +4,9 @@
 
 ### DataGithubUserExternalIdentity <a name="DataGithubUserExternalIdentity" id="@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentity"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity github_user_external_identity}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity | github_user_external_identity}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentity.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataGithubUserExternalIden
 
 The id of the existing DataGithubUserExternalIdentity that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -700,8 +702,8 @@ const dataGithubUserExternalIdentityConfig: dataGithubUserExternalIdentity.DataG
 | <code><a href="#@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentityConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentityConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentityConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentityConfig.property.username">username</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#username DataGithubUserExternalIdentity#username}. |
-| <code><a href="#@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentityConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#id DataGithubUserExternalIdentity#id}. |
+| <code><a href="#@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentityConfig.property.username">username</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#username \| DataGithubUserExternalIdentity#username}. |
+| <code><a href="#@cdktn/provider-github.dataGithubUserExternalIdentity.DataGithubUserExternalIdentityConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#id \| DataGithubUserExternalIdentity#id}. |
 
 ---
 
@@ -783,7 +785,7 @@ public readonly username: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#username DataGithubUserExternalIdentity#username}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#username | DataGithubUserExternalIdentity#username}.
 
 ---
 
@@ -795,7 +797,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#id DataGithubUserExternalIdentity#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/user_external_identity#id | DataGithubUserExternalIdentity#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

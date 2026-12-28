@@ -4,7 +4,9 @@
 
 ### OrganizationRoleTeam <a name="OrganizationRoleTeam" id="@cdktn/provider-github.organizationRoleTeam.OrganizationRoleTeam"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team github_organization_role_team}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team | github_organization_role_team}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.organizationRoleTeam.OrganizationRoleTeam.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the OrganizationRoleTeam to im
 
 The id of the existing OrganizationRoleTeam that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -826,7 +828,7 @@ import "github.com/cdktn-io/cdktn-provider-github-go/github/v19/organizationrole
 | <code><a href="#@cdktn/provider-github.organizationRoleTeam.OrganizationRoleTeamConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.organizationRoleTeam.OrganizationRoleTeamConfig.property.roleId">RoleId</a></code> | <code>*f64</code> | The ID of the organization role. |
 | <code><a href="#@cdktn/provider-github.organizationRoleTeam.OrganizationRoleTeamConfig.property.teamSlug">TeamSlug</a></code> | <code>*string</code> | The slug of the team name. |
-| <code><a href="#@cdktn/provider-github.organizationRoleTeam.OrganizationRoleTeamConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#id OrganizationRoleTeam#id}. |
+| <code><a href="#@cdktn/provider-github.organizationRoleTeam.OrganizationRoleTeamConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#id \| OrganizationRoleTeam#id}. |
 
 ---
 
@@ -910,7 +912,7 @@ RoleId *f64
 
 The ID of the organization role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#role_id OrganizationRoleTeam#role_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#role_id | OrganizationRoleTeam#role_id}
 
 ---
 
@@ -924,7 +926,7 @@ TeamSlug *string
 
 The slug of the team name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#team_slug OrganizationRoleTeam#team_slug}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#team_slug | OrganizationRoleTeam#team_slug}
 
 ---
 
@@ -936,7 +938,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#id OrganizationRoleTeam#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_role_team#id | OrganizationRoleTeam#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

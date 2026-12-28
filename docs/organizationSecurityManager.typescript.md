@@ -4,7 +4,9 @@
 
 ### OrganizationSecurityManager <a name="OrganizationSecurityManager" id="@cdktn/provider-github.organizationSecurityManager.OrganizationSecurityManager"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager github_organization_security_manager}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager | github_organization_security_manager}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.organizationSecurityManager.OrganizationSecurityManager.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the OrganizationSecurityManage
 
 The id of the existing OrganizationSecurityManager that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -792,7 +794,7 @@ const organizationSecurityManagerConfig: organizationSecurityManager.Organizatio
 | <code><a href="#@cdktn/provider-github.organizationSecurityManager.OrganizationSecurityManagerConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.organizationSecurityManager.OrganizationSecurityManagerConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.organizationSecurityManager.OrganizationSecurityManagerConfig.property.teamSlug">teamSlug</a></code> | <code>string</code> | The slug of the team to manage. |
-| <code><a href="#@cdktn/provider-github.organizationSecurityManager.OrganizationSecurityManagerConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#id OrganizationSecurityManager#id}. |
+| <code><a href="#@cdktn/provider-github.organizationSecurityManager.OrganizationSecurityManagerConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#id \| OrganizationSecurityManager#id}. |
 
 ---
 
@@ -876,7 +878,7 @@ public readonly teamSlug: string;
 
 The slug of the team to manage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#team_slug OrganizationSecurityManager#team_slug}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#team_slug | OrganizationSecurityManager#team_slug}
 
 ---
 
@@ -888,7 +890,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#id OrganizationSecurityManager#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/organization_security_manager#id | OrganizationSecurityManager#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

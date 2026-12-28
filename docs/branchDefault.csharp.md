@@ -4,7 +4,9 @@
 
 ### BranchDefault <a name="BranchDefault" id="@cdktn/provider-github.branchDefault.BranchDefault"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default github_branch_default}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default | github_branch_default}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.branchDefault.BranchDefault.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the BranchDefault to import.
 
 The id of the existing BranchDefault that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -928,7 +930,7 @@ new BranchDefaultConfig {
 | <code><a href="#@cdktn/provider-github.branchDefault.BranchDefaultConfig.property.branch">Branch</a></code> | <code>string</code> | The name of the branch to set as the default (e.g. 'main'). |
 | <code><a href="#@cdktn/provider-github.branchDefault.BranchDefaultConfig.property.repository">Repository</a></code> | <code>string</code> | The name of the GitHub repository. |
 | <code><a href="#@cdktn/provider-github.branchDefault.BranchDefaultConfig.property.etag">Etag</a></code> | <code>string</code> | The ETag header for the repository API response. |
-| <code><a href="#@cdktn/provider-github.branchDefault.BranchDefaultConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#id BranchDefault#id}. |
+| <code><a href="#@cdktn/provider-github.branchDefault.BranchDefaultConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#id \| BranchDefault#id}. |
 | <code><a href="#@cdktn/provider-github.branchDefault.BranchDefaultConfig.property.rename">Rename</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | If `true` rename the existing branch when the `branch` input is changed. Defaults to 'false'. |
 | <code><a href="#@cdktn/provider-github.branchDefault.BranchDefaultConfig.property.waitForRename">WaitForRename</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | If `true`, poll until GitHub propagates the renamed default branch before proceeding. |
 
@@ -1014,7 +1016,7 @@ public string Branch { get; set; }
 
 The name of the branch to set as the default (e.g. 'main').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#branch BranchDefault#branch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#branch | BranchDefault#branch}
 
 ---
 
@@ -1028,7 +1030,7 @@ public string Repository { get; set; }
 
 The name of the GitHub repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#repository BranchDefault#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#repository | BranchDefault#repository}
 
 ---
 
@@ -1042,7 +1044,7 @@ public string Etag { get; set; }
 
 The ETag header for the repository API response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#etag BranchDefault#etag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#etag | BranchDefault#etag}
 
 ---
 
@@ -1054,7 +1056,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#id BranchDefault#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#id | BranchDefault#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1071,7 +1073,7 @@ public bool|IResolvable Rename { get; set; }
 
 If `true` rename the existing branch when the `branch` input is changed. Defaults to 'false'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#rename BranchDefault#rename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#rename | BranchDefault#rename}
 
 ---
 
@@ -1087,7 +1089,7 @@ If `true`, poll until GitHub propagates the renamed default branch before procee
 
 Only has effect when `rename` is also `true`. Defaults to 'false'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#wait_for_rename BranchDefault#wait_for_rename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/branch_default#wait_for_rename | BranchDefault#wait_for_rename}
 
 ---
 

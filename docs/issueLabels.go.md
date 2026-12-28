@@ -4,7 +4,9 @@
 
 ### IssueLabels <a name="IssueLabels" id="@cdktn/provider-github.issueLabels.IssueLabels"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels github_issue_labels}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels | github_issue_labels}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.issueLabels.IssueLabels.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the IssueLabels to import.
 
 The id of the existing IssueLabels that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -845,7 +847,7 @@ import "github.com/cdktn-io/cdktn-provider-github-go/github/v19/issuelabels"
 | <code><a href="#@cdktn/provider-github.issueLabels.IssueLabelsConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.issueLabels.IssueLabelsConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.issueLabels.IssueLabelsConfig.property.repository">Repository</a></code> | <code>*string</code> | The GitHub repository. |
-| <code><a href="#@cdktn/provider-github.issueLabels.IssueLabelsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#id IssueLabels#id}. |
+| <code><a href="#@cdktn/provider-github.issueLabels.IssueLabelsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#id \| IssueLabels#id}. |
 | <code><a href="#@cdktn/provider-github.issueLabels.IssueLabelsConfig.property.label">Label</a></code> | <code>interface{}</code> | label block. |
 
 ---
@@ -930,7 +932,7 @@ Repository *string
 
 The GitHub repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#repository IssueLabels#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#repository | IssueLabels#repository}
 
 ---
 
@@ -942,7 +944,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#id IssueLabels#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#id | IssueLabels#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -959,7 +961,7 @@ Label interface{}
 
 label block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#label IssueLabels#label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#label | IssueLabels#label}
 
 ---
 
@@ -997,7 +999,7 @@ Color *string
 
 A 6 character hex code, without the leading '#', identifying the color of the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#color IssueLabels#color}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#color | IssueLabels#color}
 
 ---
 
@@ -1011,7 +1013,7 @@ Name *string
 
 The name of the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#name IssueLabels#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#name | IssueLabels#name}
 
 ---
 
@@ -1025,13 +1027,15 @@ Description *string
 
 A short description of the label.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#description IssueLabels#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/issue_labels#description | IssueLabels#description}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### IssueLabelsLabelList <a name="IssueLabelsLabelList" id="@cdktn/provider-github.issueLabels.IssueLabelsLabelList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.issueLabels.IssueLabelsLabelList.Initializer"></a>
 
@@ -1192,6 +1196,8 @@ func InternalValue() interface{}
 
 
 ### IssueLabelsLabelOutputReference <a name="IssueLabelsLabelOutputReference" id="@cdktn/provider-github.issueLabels.IssueLabelsLabelOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.issueLabels.IssueLabelsLabelOutputReference.Initializer"></a>
 

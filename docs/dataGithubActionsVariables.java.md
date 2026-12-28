@@ -4,7 +4,9 @@
 
 ### DataGithubActionsVariables <a name="DataGithubActionsVariables" id="@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables github_actions_variables}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables | github_actions_variables}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer"></a>
 
@@ -36,9 +38,9 @@ DataGithubActionsVariables.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.fullName">fullName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name DataGithubActionsVariables#full_name}. |
-| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id DataGithubActionsVariables#id}. |
-| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name DataGithubActionsVariables#name}. |
+| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.fullName">fullName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name \| DataGithubActionsVariables#full_name}. |
+| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id \| DataGithubActionsVariables#id}. |
+| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariables.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name \| DataGithubActionsVariables#name}. |
 
 ---
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name DataGithubActionsVariables#full_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name | DataGithubActionsVariables#full_name}.
 
 ---
 
@@ -114,7 +116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id DataGithubActionsVariables#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id | DataGithubActionsVariables#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -125,7 +127,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name DataGithubActionsVariables#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name | DataGithubActionsVariables#name}.
 
 ---
 
@@ -526,7 +528,7 @@ The construct id used in the generated config for the DataGithubActionsVariables
 
 The id of the existing DataGithubActionsVariables that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -808,9 +810,9 @@ DataGithubActionsVariablesConfig.builder()
 | <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.fullName">fullName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name DataGithubActionsVariables#full_name}. |
-| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id DataGithubActionsVariables#id}. |
-| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name DataGithubActionsVariables#name}. |
+| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.fullName">fullName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name \| DataGithubActionsVariables#full_name}. |
+| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id \| DataGithubActionsVariables#id}. |
+| <code><a href="#@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name \| DataGithubActionsVariables#name}. |
 
 ---
 
@@ -892,7 +894,7 @@ public java.lang.String getFullName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name DataGithubActionsVariables#full_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#full_name | DataGithubActionsVariables#full_name}.
 
 ---
 
@@ -904,7 +906,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id DataGithubActionsVariables#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#id | DataGithubActionsVariables#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -919,7 +921,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name DataGithubActionsVariables#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/actions_variables#name | DataGithubActionsVariables#name}.
 
 ---
 
@@ -938,6 +940,8 @@ DataGithubActionsVariablesVariables.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataGithubActionsVariablesVariablesList <a name="DataGithubActionsVariablesVariablesList" id="@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesVariablesList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesVariablesList.Initializer"></a>
 
@@ -1087,6 +1091,8 @@ public java.lang.String getFqn();
 
 
 ### DataGithubActionsVariablesVariablesOutputReference <a name="DataGithubActionsVariablesVariablesOutputReference" id="@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesVariablesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubActionsVariables.DataGithubActionsVariablesVariablesOutputReference.Initializer"></a>
 

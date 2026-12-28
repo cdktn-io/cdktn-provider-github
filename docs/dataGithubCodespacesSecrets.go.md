@@ -4,7 +4,9 @@
 
 ### DataGithubCodespacesSecrets <a name="DataGithubCodespacesSecrets" id="@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecrets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets github_codespaces_secrets}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets | github_codespaces_secrets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecrets.Initializer"></a>
 
@@ -443,7 +445,7 @@ The construct id used in the generated config for the DataGithubCodespacesSecret
 
 The id of the existing DataGithubCodespacesSecrets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -726,7 +728,7 @@ import "github.com/cdktn-io/cdktn-provider-github-go/github/v19/datagithubcodesp
 | <code><a href="#@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsConfig.property.fullName">FullName</a></code> | <code>*string</code> | Full name of the repository (in `org/name` format). |
-| <code><a href="#@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#id DataGithubCodespacesSecrets#id}. |
+| <code><a href="#@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#id \| DataGithubCodespacesSecrets#id}. |
 | <code><a href="#@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsConfig.property.name">Name</a></code> | <code>*string</code> | The name of the repository. |
 
 ---
@@ -811,7 +813,7 @@ FullName *string
 
 Full name of the repository (in `org/name` format).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#full_name DataGithubCodespacesSecrets#full_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#full_name | DataGithubCodespacesSecrets#full_name}
 
 ---
 
@@ -823,7 +825,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#id DataGithubCodespacesSecrets#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#id | DataGithubCodespacesSecrets#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -840,7 +842,7 @@ Name *string
 
 The name of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#name DataGithubCodespacesSecrets#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/codespaces_secrets#name | DataGithubCodespacesSecrets#name}
 
 ---
 
@@ -860,6 +862,8 @@ import "github.com/cdktn-io/cdktn-provider-github-go/github/v19/datagithubcodesp
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataGithubCodespacesSecretsSecretsList <a name="DataGithubCodespacesSecretsSecretsList" id="@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsSecretsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsSecretsList.Initializer"></a>
 
@@ -1009,6 +1013,8 @@ func Fqn() *string
 
 
 ### DataGithubCodespacesSecretsSecretsOutputReference <a name="DataGithubCodespacesSecretsSecretsOutputReference" id="@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsSecretsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubCodespacesSecrets.DataGithubCodespacesSecretsSecretsOutputReference.Initializer"></a>
 
