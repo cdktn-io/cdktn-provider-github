@@ -4,7 +4,9 @@
 
 ### RepositoryTopics <a name="RepositoryTopics" id="@cdktn/provider-github.repositoryTopics.RepositoryTopics"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics github_repository_topics}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics | github_repository_topics}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.repositoryTopics.RepositoryTopics.Initializer"></a>
 
@@ -38,7 +40,7 @@ RepositoryTopics.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopics.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopics.Initializer.parameter.repository">repository</a></code> | <code>java.lang.String</code> | The name of the repository. The name is not case sensitive. |
 | <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopics.Initializer.parameter.topics">topics</a></code> | <code>java.util.List<java.lang.String></code> | An array of topics to add to the repository. |
-| <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopics.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id RepositoryTopics#id}. |
+| <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopics.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id \| RepositoryTopics#id}. |
 
 ---
 
@@ -108,7 +110,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the repository. The name is not case sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#repository RepositoryTopics#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#repository | RepositoryTopics#repository}
 
 ---
 
@@ -120,7 +122,7 @@ An array of topics to add to the repository.
 
 Pass one or more topics to replace the set of existing topics. Send an empty array ([]) to clear all topics from the repository. Note: Topic names cannot contain uppercase letters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#topics RepositoryTopics#topics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#topics | RepositoryTopics#topics}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id RepositoryTopics#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id | RepositoryTopics#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -622,7 +624,7 @@ The construct id used in the generated config for the RepositoryTopics to import
 
 The id of the existing RepositoryTopics that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -917,7 +919,7 @@ RepositoryTopicsConfig.builder()
 | <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopicsConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopicsConfig.property.repository">repository</a></code> | <code>java.lang.String</code> | The name of the repository. The name is not case sensitive. |
 | <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopicsConfig.property.topics">topics</a></code> | <code>java.util.List<java.lang.String></code> | An array of topics to add to the repository. |
-| <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopicsConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id RepositoryTopics#id}. |
+| <code><a href="#@cdktn/provider-github.repositoryTopics.RepositoryTopicsConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id \| RepositoryTopics#id}. |
 
 ---
 
@@ -1001,7 +1003,7 @@ public java.lang.String getRepository();
 
 The name of the repository. The name is not case sensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#repository RepositoryTopics#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#repository | RepositoryTopics#repository}
 
 ---
 
@@ -1017,7 +1019,7 @@ An array of topics to add to the repository.
 
 Pass one or more topics to replace the set of existing topics. Send an empty array ([]) to clear all topics from the repository. Note: Topic names cannot contain uppercase letters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#topics RepositoryTopics#topics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#topics | RepositoryTopics#topics}
 
 ---
 
@@ -1029,7 +1031,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id RepositoryTopics#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_topics#id | RepositoryTopics#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

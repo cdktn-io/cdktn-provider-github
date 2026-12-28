@@ -4,7 +4,9 @@
 
 ### RepositoryProject <a name="RepositoryProject" id="@cdktn/provider-github.repositoryProject.RepositoryProject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project github_repository_project}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project | github_repository_project}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.repositoryProject.RepositoryProject.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the RepositoryProject to impor
 
 The id of the existing RepositoryProject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -898,8 +900,8 @@ new RepositoryProjectConfig {
 | <code><a href="#@cdktn/provider-github.repositoryProject.RepositoryProjectConfig.property.name">Name</a></code> | <code>string</code> | The name of the project. |
 | <code><a href="#@cdktn/provider-github.repositoryProject.RepositoryProjectConfig.property.repository">Repository</a></code> | <code>string</code> | The repository of the project. |
 | <code><a href="#@cdktn/provider-github.repositoryProject.RepositoryProjectConfig.property.body">Body</a></code> | <code>string</code> | The body of the project. |
-| <code><a href="#@cdktn/provider-github.repositoryProject.RepositoryProjectConfig.property.etag">Etag</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#etag RepositoryProject#etag}. |
-| <code><a href="#@cdktn/provider-github.repositoryProject.RepositoryProjectConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#id RepositoryProject#id}. |
+| <code><a href="#@cdktn/provider-github.repositoryProject.RepositoryProjectConfig.property.etag">Etag</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#etag \| RepositoryProject#etag}. |
+| <code><a href="#@cdktn/provider-github.repositoryProject.RepositoryProjectConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#id \| RepositoryProject#id}. |
 
 ---
 
@@ -983,7 +985,7 @@ public string Name { get; set; }
 
 The name of the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#name RepositoryProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#name | RepositoryProject#name}
 
 ---
 
@@ -997,7 +999,7 @@ public string Repository { get; set; }
 
 The repository of the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#repository RepositoryProject#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#repository | RepositoryProject#repository}
 
 ---
 
@@ -1011,7 +1013,7 @@ public string Body { get; set; }
 
 The body of the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#body RepositoryProject#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#body | RepositoryProject#body}
 
 ---
 
@@ -1023,7 +1025,7 @@ public string Etag { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#etag RepositoryProject#etag}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#etag | RepositoryProject#etag}.
 
 ---
 
@@ -1035,7 +1037,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#id RepositoryProject#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_project#id | RepositoryProject#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

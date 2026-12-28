@@ -4,7 +4,9 @@
 
 ### RepositoryMilestone <a name="RepositoryMilestone" id="@cdktn/provider-github.repositoryMilestone.RepositoryMilestone"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone github_repository_milestone}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone | github_repository_milestone}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.repositoryMilestone.RepositoryMilestone.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the RepositoryMilestone to imp
 
 The id of the existing RepositoryMilestone that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -953,7 +955,7 @@ new RepositoryMilestoneConfig {
 | <code><a href="#@cdktn/provider-github.repositoryMilestone.RepositoryMilestoneConfig.property.title">Title</a></code> | <code>string</code> | The title of the milestone. |
 | <code><a href="#@cdktn/provider-github.repositoryMilestone.RepositoryMilestoneConfig.property.description">Description</a></code> | <code>string</code> | A description of the milestone. |
 | <code><a href="#@cdktn/provider-github.repositoryMilestone.RepositoryMilestoneConfig.property.dueDate">DueDate</a></code> | <code>string</code> | The milestone due date. In 'yyyy-mm-dd' format. |
-| <code><a href="#@cdktn/provider-github.repositoryMilestone.RepositoryMilestoneConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#id RepositoryMilestone#id}. |
+| <code><a href="#@cdktn/provider-github.repositoryMilestone.RepositoryMilestoneConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#id \| RepositoryMilestone#id}. |
 | <code><a href="#@cdktn/provider-github.repositoryMilestone.RepositoryMilestoneConfig.property.state">State</a></code> | <code>string</code> | The state of the milestone. Either 'open' or 'closed'. Default: 'open'. |
 
 ---
@@ -1038,7 +1040,7 @@ public string Owner { get; set; }
 
 The owner of the GitHub Repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#owner RepositoryMilestone#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#owner | RepositoryMilestone#owner}
 
 ---
 
@@ -1052,7 +1054,7 @@ public string Repository { get; set; }
 
 The name of the GitHub Repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#repository RepositoryMilestone#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#repository | RepositoryMilestone#repository}
 
 ---
 
@@ -1066,7 +1068,7 @@ public string Title { get; set; }
 
 The title of the milestone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#title RepositoryMilestone#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#title | RepositoryMilestone#title}
 
 ---
 
@@ -1080,7 +1082,7 @@ public string Description { get; set; }
 
 A description of the milestone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#description RepositoryMilestone#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#description | RepositoryMilestone#description}
 
 ---
 
@@ -1094,7 +1096,7 @@ public string DueDate { get; set; }
 
 The milestone due date. In 'yyyy-mm-dd' format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#due_date RepositoryMilestone#due_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#due_date | RepositoryMilestone#due_date}
 
 ---
 
@@ -1106,7 +1108,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#id RepositoryMilestone#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#id | RepositoryMilestone#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1123,7 +1125,7 @@ public string State { get; set; }
 
 The state of the milestone. Either 'open' or 'closed'. Default: 'open'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#state RepositoryMilestone#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/repository_milestone#state | RepositoryMilestone#state}
 
 ---
 

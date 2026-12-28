@@ -4,7 +4,9 @@
 
 ### Team <a name="Team" id="@cdktn/provider-github.team.Team"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team github_team}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team | github_team}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.team.Team.Initializer"></a>
 
@@ -48,7 +50,7 @@ team.Team(
 | <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.name">name</a></code> | <code>str</code> | The name of the team. |
 | <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.createDefaultMaintainer">create_default_maintainer</a></code> | <code>bool \| cdktn.IResolvable</code> | Adds a default maintainer to the team. Adds the creating user to the team when 'true'. |
 | <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.description">description</a></code> | <code>str</code> | A description of the team. |
-| <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id Team#id}. |
+| <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id \| Team#id}. |
 | <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.ldapDn">ldap_dn</a></code> | <code>str</code> | The LDAP Distinguished Name of the group where membership will be synchronized. Only available in GitHub Enterprise Server. |
 | <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.notificationSetting">notification_setting</a></code> | <code>str</code> | The notification setting for the team. Must be one of 'notifications_enabled' or 'notifications_disabled'. |
 | <code><a href="#@cdktn/provider-github.team.Team.Initializer.parameter.parentTeamId">parent_team_id</a></code> | <code>str</code> | The ID or slug of the parent team, if this is a nested team. |
@@ -124,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#name Team#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#name | Team#name}
 
 ---
 
@@ -134,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 Adds a default maintainer to the team. Adds the creating user to the team when 'true'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#create_default_maintainer Team#create_default_maintainer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#create_default_maintainer | Team#create_default_maintainer}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 A description of the team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#description Team#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#description | Team#description}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id Team#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id | Team#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -165,7 +167,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 The LDAP Distinguished Name of the group where membership will be synchronized. Only available in GitHub Enterprise Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#ldap_dn Team#ldap_dn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#ldap_dn | Team#ldap_dn}
 
 ---
 
@@ -175,7 +177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 The notification setting for the team. Must be one of 'notifications_enabled' or 'notifications_disabled'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#notification_setting Team#notification_setting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#notification_setting | Team#notification_setting}
 
 ---
 
@@ -185,7 +187,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 The ID or slug of the parent team, if this is a nested team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_id Team#parent_team_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_id | Team#parent_team_id}
 
 ---
 
@@ -195,7 +197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 The id of the parent team read in Github.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_id Team#parent_team_read_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_id | Team#parent_team_read_id}
 
 ---
 
@@ -205,7 +207,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 The id of the parent team read in Github.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_slug Team#parent_team_read_slug}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_slug | Team#parent_team_read_slug}
 
 ---
 
@@ -215,7 +217,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integ
 
 The level of privacy for the team. Must be one of 'secret' or 'closed'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#privacy Team#privacy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#privacy | Team#privacy}
 
 ---
 
@@ -814,7 +816,7 @@ The construct id used in the generated config for the Team to import.
 
 The id of the existing Team that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1315,7 +1317,7 @@ team.TeamConfig(
 | <code><a href="#@cdktn/provider-github.team.TeamConfig.property.name">name</a></code> | <code>str</code> | The name of the team. |
 | <code><a href="#@cdktn/provider-github.team.TeamConfig.property.createDefaultMaintainer">create_default_maintainer</a></code> | <code>bool \| cdktn.IResolvable</code> | Adds a default maintainer to the team. Adds the creating user to the team when 'true'. |
 | <code><a href="#@cdktn/provider-github.team.TeamConfig.property.description">description</a></code> | <code>str</code> | A description of the team. |
-| <code><a href="#@cdktn/provider-github.team.TeamConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id Team#id}. |
+| <code><a href="#@cdktn/provider-github.team.TeamConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id \| Team#id}. |
 | <code><a href="#@cdktn/provider-github.team.TeamConfig.property.ldapDn">ldap_dn</a></code> | <code>str</code> | The LDAP Distinguished Name of the group where membership will be synchronized. Only available in GitHub Enterprise Server. |
 | <code><a href="#@cdktn/provider-github.team.TeamConfig.property.notificationSetting">notification_setting</a></code> | <code>str</code> | The notification setting for the team. Must be one of 'notifications_enabled' or 'notifications_disabled'. |
 | <code><a href="#@cdktn/provider-github.team.TeamConfig.property.parentTeamId">parent_team_id</a></code> | <code>str</code> | The ID or slug of the parent team, if this is a nested team. |
@@ -1405,7 +1407,7 @@ name: str
 
 The name of the team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#name Team#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#name | Team#name}
 
 ---
 
@@ -1419,7 +1421,7 @@ create_default_maintainer: bool | IResolvable
 
 Adds a default maintainer to the team. Adds the creating user to the team when 'true'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#create_default_maintainer Team#create_default_maintainer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#create_default_maintainer | Team#create_default_maintainer}
 
 ---
 
@@ -1433,7 +1435,7 @@ description: str
 
 A description of the team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#description Team#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#description | Team#description}
 
 ---
 
@@ -1445,7 +1447,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id Team#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#id | Team#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1462,7 +1464,7 @@ ldap_dn: str
 
 The LDAP Distinguished Name of the group where membership will be synchronized. Only available in GitHub Enterprise Server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#ldap_dn Team#ldap_dn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#ldap_dn | Team#ldap_dn}
 
 ---
 
@@ -1476,7 +1478,7 @@ notification_setting: str
 
 The notification setting for the team. Must be one of 'notifications_enabled' or 'notifications_disabled'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#notification_setting Team#notification_setting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#notification_setting | Team#notification_setting}
 
 ---
 
@@ -1490,7 +1492,7 @@ parent_team_id: str
 
 The ID or slug of the parent team, if this is a nested team.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_id Team#parent_team_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_id | Team#parent_team_id}
 
 ---
 
@@ -1504,7 +1506,7 @@ parent_team_read_id: str
 
 The id of the parent team read in Github.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_id Team#parent_team_read_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_id | Team#parent_team_read_id}
 
 ---
 
@@ -1518,7 +1520,7 @@ parent_team_read_slug: str
 
 The id of the parent team read in Github.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_slug Team#parent_team_read_slug}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#parent_team_read_slug | Team#parent_team_read_slug}
 
 ---
 
@@ -1532,7 +1534,7 @@ privacy: str
 
 The level of privacy for the team. Must be one of 'secret' or 'closed'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#privacy Team#privacy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/team#privacy | Team#privacy}
 
 ---
 

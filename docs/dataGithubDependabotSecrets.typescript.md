@@ -4,7 +4,9 @@
 
 ### DataGithubDependabotSecrets <a name="DataGithubDependabotSecrets" id="@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecrets"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets github_dependabot_secrets}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets | github_dependabot_secrets}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecrets.Initializer"></a>
 
@@ -443,7 +445,7 @@ The construct id used in the generated config for the DataGithubDependabotSecret
 
 The id of the existing DataGithubDependabotSecrets that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -714,9 +716,9 @@ const dataGithubDependabotSecretsConfig: dataGithubDependabotSecrets.DataGithubD
 | <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.fullName">fullName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#full_name DataGithubDependabotSecrets#full_name}. |
-| <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#id DataGithubDependabotSecrets#id}. |
-| <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#name DataGithubDependabotSecrets#name}. |
+| <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.fullName">fullName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#full_name \| DataGithubDependabotSecrets#full_name}. |
+| <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#id \| DataGithubDependabotSecrets#id}. |
+| <code><a href="#@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#name \| DataGithubDependabotSecrets#name}. |
 
 ---
 
@@ -798,7 +800,7 @@ public readonly fullName: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#full_name DataGithubDependabotSecrets#full_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#full_name | DataGithubDependabotSecrets#full_name}.
 
 ---
 
@@ -810,7 +812,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#id DataGithubDependabotSecrets#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#id | DataGithubDependabotSecrets#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -825,7 +827,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#name DataGithubDependabotSecrets#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/dependabot_secrets#name | DataGithubDependabotSecrets#name}.
 
 ---
 
@@ -843,6 +845,8 @@ const dataGithubDependabotSecretsSecrets: dataGithubDependabotSecrets.DataGithub
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataGithubDependabotSecretsSecretsList <a name="DataGithubDependabotSecretsSecretsList" id="@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsSecretsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsSecretsList.Initializer"></a>
 
@@ -992,6 +996,8 @@ public readonly fqn: string;
 
 
 ### DataGithubDependabotSecretsSecretsOutputReference <a name="DataGithubDependabotSecretsSecretsOutputReference" id="@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsSecretsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubDependabotSecrets.DataGithubDependabotSecretsSecretsOutputReference.Initializer"></a>
 

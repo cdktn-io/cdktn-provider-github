@@ -4,7 +4,9 @@
 
 ### DataGithubReleaseAsset <a name="DataGithubReleaseAsset" id="@cdktn/provider-github.dataGithubReleaseAsset.DataGithubReleaseAsset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset github_release_asset}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset | github_release_asset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubReleaseAsset.DataGithubReleaseAsset.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataGithubReleaseAsset to 
 
 The id of the existing DataGithubReleaseAsset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -867,7 +869,7 @@ import "github.com/cdktn-io/cdktn-provider-github-go/github/v19/datagithubreleas
 | <code><a href="#@cdktn/provider-github.dataGithubReleaseAsset.DataGithubReleaseAssetConfig.property.owner">Owner</a></code> | <code>*string</code> | Owner of the repository. |
 | <code><a href="#@cdktn/provider-github.dataGithubReleaseAsset.DataGithubReleaseAssetConfig.property.repository">Repository</a></code> | <code>*string</code> | Name of the repository to retrieve the release asset from. |
 | <code><a href="#@cdktn/provider-github.dataGithubReleaseAsset.DataGithubReleaseAssetConfig.property.downloadFileContents">DownloadFileContents</a></code> | <code>interface{}</code> | Whether to download the asset file content into the `file_contents` attribute. |
-| <code><a href="#@cdktn/provider-github.dataGithubReleaseAsset.DataGithubReleaseAssetConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#id DataGithubReleaseAsset#id}. |
+| <code><a href="#@cdktn/provider-github.dataGithubReleaseAsset.DataGithubReleaseAssetConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#id \| DataGithubReleaseAsset#id}. |
 
 ---
 
@@ -951,7 +953,7 @@ AssetId *f64
 
 ID of the release asset to retrieve.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#asset_id DataGithubReleaseAsset#asset_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#asset_id | DataGithubReleaseAsset#asset_id}
 
 ---
 
@@ -965,7 +967,7 @@ Owner *string
 
 Owner of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#owner DataGithubReleaseAsset#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#owner | DataGithubReleaseAsset#owner}
 
 ---
 
@@ -979,7 +981,7 @@ Repository *string
 
 Name of the repository to retrieve the release asset from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#repository DataGithubReleaseAsset#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#repository | DataGithubReleaseAsset#repository}
 
 ---
 
@@ -993,7 +995,7 @@ DownloadFileContents interface{}
 
 Whether to download the asset file content into the `file_contents` attribute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#download_file_contents DataGithubReleaseAsset#download_file_contents}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#download_file_contents | DataGithubReleaseAsset#download_file_contents}
 
 ---
 
@@ -1005,7 +1007,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#id DataGithubReleaseAsset#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release_asset#id | DataGithubReleaseAsset#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

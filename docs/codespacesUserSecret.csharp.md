@@ -4,7 +4,9 @@
 
 ### CodespacesUserSecret <a name="CodespacesUserSecret" id="@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecret"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret github_codespaces_user_secret}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret | github_codespaces_user_secret}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecret.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the CodespacesUserSecret to im
 
 The id of the existing CodespacesUserSecret that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -915,7 +917,7 @@ new CodespacesUserSecretConfig {
 | <code><a href="#@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecretConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecretConfig.property.secretName">SecretName</a></code> | <code>string</code> | Name of the secret. |
 | <code><a href="#@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecretConfig.property.encryptedValue">EncryptedValue</a></code> | <code>string</code> | Encrypted value of the secret using the GitHub public key in Base64 format. |
-| <code><a href="#@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecretConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#id CodespacesUserSecret#id}. |
+| <code><a href="#@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecretConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#id \| CodespacesUserSecret#id}. |
 | <code><a href="#@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecretConfig.property.plaintextValue">PlaintextValue</a></code> | <code>string</code> | Plaintext value of the secret to be encrypted. |
 | <code><a href="#@cdktn/provider-github.codespacesUserSecret.CodespacesUserSecretConfig.property.selectedRepositoryIds">SelectedRepositoryIds</a></code> | <code>double[]</code> | An array of repository ids that can access the user secret. |
 
@@ -1001,7 +1003,7 @@ public string SecretName { get; set; }
 
 Name of the secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#secret_name CodespacesUserSecret#secret_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#secret_name | CodespacesUserSecret#secret_name}
 
 ---
 
@@ -1015,7 +1017,7 @@ public string EncryptedValue { get; set; }
 
 Encrypted value of the secret using the GitHub public key in Base64 format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#encrypted_value CodespacesUserSecret#encrypted_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#encrypted_value | CodespacesUserSecret#encrypted_value}
 
 ---
 
@@ -1027,7 +1029,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#id CodespacesUserSecret#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#id | CodespacesUserSecret#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1044,7 +1046,7 @@ public string PlaintextValue { get; set; }
 
 Plaintext value of the secret to be encrypted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#plaintext_value CodespacesUserSecret#plaintext_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#plaintext_value | CodespacesUserSecret#plaintext_value}
 
 ---
 
@@ -1058,7 +1060,7 @@ public double[] SelectedRepositoryIds { get; set; }
 
 An array of repository ids that can access the user secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#selected_repository_ids CodespacesUserSecret#selected_repository_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/resources/codespaces_user_secret#selected_repository_ids | CodespacesUserSecret#selected_repository_ids}
 
 ---
 

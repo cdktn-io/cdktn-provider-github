@@ -4,7 +4,9 @@
 
 ### DataGithubRelease <a name="DataGithubRelease" id="@cdktn/provider-github.dataGithubRelease.DataGithubRelease"></a>
 
-Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release github_release}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release | github_release}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubRelease.DataGithubRelease.Initializer"></a>
 
@@ -443,7 +445,7 @@ The construct id used in the generated config for the DataGithubRelease to impor
 
 The id of the existing DataGithubRelease that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -964,7 +966,7 @@ new DataGithubReleaseConfig {
 | <code><a href="#@cdktn/provider-github.dataGithubRelease.DataGithubReleaseConfig.property.owner">Owner</a></code> | <code>string</code> | Owner of the repository. |
 | <code><a href="#@cdktn/provider-github.dataGithubRelease.DataGithubReleaseConfig.property.repository">Repository</a></code> | <code>string</code> | Name of the repository to retrieve the release from. |
 | <code><a href="#@cdktn/provider-github.dataGithubRelease.DataGithubReleaseConfig.property.retrieveBy">RetrieveBy</a></code> | <code>string</code> | Describes how to fetch the release. Valid values are `id`, `tag`, `latest`. |
-| <code><a href="#@cdktn/provider-github.dataGithubRelease.DataGithubReleaseConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#id DataGithubRelease#id}. |
+| <code><a href="#@cdktn/provider-github.dataGithubRelease.DataGithubReleaseConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#id \| DataGithubRelease#id}. |
 | <code><a href="#@cdktn/provider-github.dataGithubRelease.DataGithubReleaseConfig.property.releaseId">ReleaseId</a></code> | <code>double</code> | ID of the release to retrieve. Must be specified when `retrieve_by` = `id`. |
 | <code><a href="#@cdktn/provider-github.dataGithubRelease.DataGithubReleaseConfig.property.releaseTag">ReleaseTag</a></code> | <code>string</code> | ID of the release to retrieve. Must be specified when `retrieve_by` = `tag`. |
 
@@ -1050,7 +1052,7 @@ public string Owner { get; set; }
 
 Owner of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#owner DataGithubRelease#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#owner | DataGithubRelease#owner}
 
 ---
 
@@ -1064,7 +1066,7 @@ public string Repository { get; set; }
 
 Name of the repository to retrieve the release from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#repository DataGithubRelease#repository}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#repository | DataGithubRelease#repository}
 
 ---
 
@@ -1078,7 +1080,7 @@ public string RetrieveBy { get; set; }
 
 Describes how to fetch the release. Valid values are `id`, `tag`, `latest`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#retrieve_by DataGithubRelease#retrieve_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#retrieve_by | DataGithubRelease#retrieve_by}
 
 ---
 
@@ -1090,7 +1092,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#id DataGithubRelease#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#id | DataGithubRelease#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1107,7 +1109,7 @@ public double ReleaseId { get; set; }
 
 ID of the release to retrieve. Must be specified when `retrieve_by` = `id`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#release_id DataGithubRelease#release_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#release_id | DataGithubRelease#release_id}
 
 ---
 
@@ -1121,13 +1123,15 @@ public string ReleaseTag { get; set; }
 
 ID of the release to retrieve. Must be specified when `retrieve_by` = `tag`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#release_tag DataGithubRelease#release_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/integrations/github/6.13.0/docs/data-sources/release#release_tag | DataGithubRelease#release_tag}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataGithubReleaseAssetsList <a name="DataGithubReleaseAssetsList" id="@cdktn/provider-github.dataGithubRelease.DataGithubReleaseAssetsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubRelease.DataGithubReleaseAssetsList.Initializer"></a>
 
@@ -1277,6 +1281,8 @@ public string Fqn { get; }
 
 
 ### DataGithubReleaseAssetsOutputReference <a name="DataGithubReleaseAssetsOutputReference" id="@cdktn/provider-github.dataGithubRelease.DataGithubReleaseAssetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-github.dataGithubRelease.DataGithubReleaseAssetsOutputReference.Initializer"></a>
 
